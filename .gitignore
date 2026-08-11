@@ -1,0 +1,15 @@
+# Binary executable
+/todo-app
+todo-app
+
+# Data files
+todos.json
+*.json
+
+# Exports directory
+exports/
+
+# IDE / OS specific files
+.DS_Store
+*.swp
+*.tmp
